@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+.env
+data/debug_links.txt
+data/debug_shl_page.html
